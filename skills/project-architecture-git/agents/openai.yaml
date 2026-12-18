@@ -1,4 +1,4 @@
 interface:
   display_name: "项目架构与 Git 分支管理"
-  short_description: "梳理项目架构、分支职责和多仓交付，核对知识库接入、恢复与发布范围"
-  default_prompt: "使用 $project-architecture-git 梳理当前项目架构、Git 分支与交付边界，生成适合本项目的管理方案。"
+  short_description: "只读梳理模块依赖和分支职责，评审多仓交付范围与知识库恢复条件"
+  default_prompt: "使用 $project-architecture-git 只读分析当前项目架构、分支与交付范围，列出证据、风险和验证建议。"
